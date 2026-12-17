@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 rows OK; totals match source,"{'OK': 160}; totals [722104, 8888, 1345, 89447]",PASS,Excel check column; totals compared with pandas sum of source CSV
+T02,Missing or empty input,1 row MISSING,"{'MISSING': 1, 'OK': 159}",PASS,Blanked spend in Data!F2 on a test copy
+T03,Constraint violation,1 row VIOLATION,"{'VIOLATION': 1, 'OK': 159}",PASS,Set clicks above impressions (Data!D2=9999) on a test copy
